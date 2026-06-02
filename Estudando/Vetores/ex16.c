@@ -1,4 +1,4 @@
-// maior elemento
+// elimina repetidos
 #include <stdio.h>
 
 int main()
