@@ -1,22 +1,26 @@
-//inverter vetor
+//procurar numm
 #include <stdio.h>
 
-int main(){
-    int n,num,cont=0;
-    scanf("%d",&n);
+int main()
+{
+    int n,x,achou=0;
+    scanf("%d", &n);
     int vet[n];
-
     for(int c=0;c<n;c++){
         scanf("%d",&vet[c]);
     }
-    printf("Numero que deseja procuurar ");
-    scanf("%d",&num);
+    scanf("%d",&x);
     for(int c=0;c<n;c++){
-        if(vet[c]==num){
-            cont++;
+        if(vet[c]==x){
+           achou=1;
         }
+        
     }
-    printf("o numero %d aparece %d vezes",num,cont);
-
-
+    if(achou==1){
+        printf("SIM");
+    }
+    else{
+        printf("NAO");
+    }
+    
 }
