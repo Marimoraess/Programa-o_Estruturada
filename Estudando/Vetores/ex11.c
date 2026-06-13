@@ -12,7 +12,7 @@ int main()
 
     maior=vet[0];
     for(int i=1;i<n;i++){
-        if(vet[i]>vet[0]){
+        if(vet[i]>maior){
             maior=vet[i];
         }
     }
